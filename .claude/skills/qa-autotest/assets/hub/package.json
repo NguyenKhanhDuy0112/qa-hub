@@ -1,0 +1,13 @@
+{
+  "name": "qa-hub",
+  "private": true,
+  "scripts": {
+    "setup": "npm install && playwright install chromium",
+    "test:skill": "python3 .claude/skills/qa-autotest/scripts/test_qa.py"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/mcp": "0.0.88",
+    "@playwright/test": "^1.66.1"
+  }
+}

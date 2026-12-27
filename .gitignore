@@ -1,0 +1,11 @@
+.env*
+.auth/
+node_modules/
+test-results/
+playwright-report/
+evidence/
+.pw-*.json
+*.zip
+.DS_Store
+__pycache__/
+.playwright-mcp/

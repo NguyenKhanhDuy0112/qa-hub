@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./projects/**/.env.*)",
+      "Read(./projects/**/.auth/**)"
+    ],
+    "ask": [
+      "Bash(*--allow-write*)",
+      "Bash(*playwright test*)"
+    ]
+  }
+}
